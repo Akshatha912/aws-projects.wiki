@@ -1,4 +1,4 @@
-1) create 2 buckets in 2 different regions
+1) create 2 buckets in 2 different regions:
 2) In bucket1, enable replication - Management > create replication rules
 ![image](https://github.com/user-attachments/assets/038b2b3c-5a67-435b-b728-a068f45fe4e2)
 
